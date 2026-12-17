@@ -320,7 +320,7 @@ export default function Footer() {
         <p>Asynarch started in Madurai, in June 2026.</p>
         <p>The idea didn&apos;t start with accounting. It started with a simpler thought: make people&apos;s lives easier. So I built things. Then I used them, and hated using them too. Easier still meant work.</p>
         <p>Software should do the job itself. Not wait for someone to run it.</p>
-        <p>For accounting, that&apos;s the whole idea: you say what happened, it takes care of the rest. For GST-registered businesses, to start.</p>
+        <p>For accounting, that&apos;s the whole idea: you say what happened, it takes care of the rest. For service businesses in India, GST-registered or not.</p>
         <p>We&apos;re a three-person team: Naveen (CTO), Nantha (CFO), and Asrul (CEO).</p>
         <p>We called it River. Accounting shouldn&apos;t be something you sit down and do. It should just move, the way a river does, without you standing over it.</p>
         <p>Built by Asynarch in Madurai. Contact: contact@asynarch.com</p>

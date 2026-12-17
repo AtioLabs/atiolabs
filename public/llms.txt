@@ -29,7 +29,7 @@ The idea didn't start with accounting. It started with a simpler thought: make p
 
 I stopped building and started watching. What people were doing with their time, everywhere, in businesses with nothing in common. One thought stuck: software should do the job itself. Not wait for someone to run it.
 
-For accounting, that's the whole idea: you say what happened, it takes care of the rest. For GST-registered businesses, to start.
+For accounting, that's the whole idea: you say what happened, it takes care of the rest. For service businesses in India, GST-registered or not.
 
 We're a three-person team: Naveen (CTO), Nantha (CFO), and Asrul (CEO).
 

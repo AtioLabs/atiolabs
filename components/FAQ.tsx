@@ -3,7 +3,7 @@ import { useState } from "react";
 const items = [
   [
     "Who is River for?",
-    "River is for GST-registered service companies in India.",
+    "River is for service businesses in India, GST-registered or not.",
   ],
   [
     "How does River decide what to record?",

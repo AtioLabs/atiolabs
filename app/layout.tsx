@@ -123,7 +123,7 @@ const jsonLd = {
           name: "Who is River for?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "River is for GST-registered service companies in India.",
+            text: "River is for service businesses in India, GST-registered or not.",
           },
         },
         {

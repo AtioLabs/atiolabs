@@ -49,7 +49,7 @@ export default function AboutPage() {
                 </p>
 
                 <p>
-                  For accounting, that&apos;s the whole idea: you say what happened, it takes care of the rest. For GST-registered businesses, to start.
+                  For accounting, that&apos;s the whole idea: you say what happened, it takes care of the rest. For service businesses in India, GST-registered or not.
                 </p>
 
                 {/* Team Section: Clean Architectural Divider */}
