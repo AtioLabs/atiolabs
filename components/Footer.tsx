@@ -317,13 +317,16 @@ export default function Footer() {
       {/* Crawlable Semantic About Section for Search Engine Spiders (Always present in initial HTML payload) */}
       <section aria-label="About Asynarch" className="sr-only">
         <h2>About Asynarch</h2>
-        <p>Asynarch started in Madurai, in June 2026.</p>
-        <p>The idea didn&apos;t start with accounting. It started with a simpler thought: make people&apos;s lives easier. So I built things. Then I used them, and hated using them too. Easier still meant work.</p>
-        <p>Software should do the job itself. Not wait for someone to run it.</p>
-        <p>For accounting, that&apos;s the whole idea: you say what happened, it takes care of the rest. For service businesses in India, GST-registered or not.</p>
-        <p>We&apos;re a three-person team: Naveen (CTO), Nantha (CFO), and Asrul (CEO).</p>
-        <p>We called it River. Accounting shouldn&apos;t be something you sit down and do. It should just move, the way a river does, without you standing over it.</p>
-        <p>Built by Asynarch in Madurai. Contact: contact@asynarch.com</p>
+        <p>I have spent a lot of time watching how businesses actually run.</p>
+        <p>The work itself is rarely the problem. A service gets delivered, a customer pays, money moves. Then another job begins: someone records what happened, remembers who owes what, chases the payment, matches it against the invoice, works out the tax. Next month, all of it again. The business ran once in the real world. Now a person runs it again inside software.</p>
+        <p>That repetition is drudgery. Memory, arithmetic, follow-up. Skilled people do it, but it is not skilled work. Software was supposed to remove it. Instead, software became one more thing that needs a human sitting in front of it, translating reality into forms. Making the forms easier only made the translation faster.</p>
+        <p>Asynarch exists to create the alternative: machines that take a job off a person entirely. We are building systems that understand what happened, work out what follows, and finish it — asking a human only when a real decision is involved. A few years ago this could not be done. Now it can, and we are the ones doing it.</p>
+        <p>River is the first of these systems, for accounting. You say what happened, and the invoice is raised, the payment recorded, the amount owed tracked, the GST and TDS worked out. The books are current because nothing waits until the end of the month to be reconstructed.</p>
+        <p>Accounting is where we begin. Every other function of a business has the same pattern — a person in the middle, doing work that no longer needs a person. Some of it is on screens. Much of it is in the physical world. We will build for those too, as we reach them.</p>
+        <p>We are three people: Naveen, Nantha, and me. We are optimistic for a plain reason. The waste is visible everywhere, the means to remove it are in our hands, and people given their time back will use it for better things.</p>
+        <p>— Asrul</p>
+        <p>River is for service businesses in India, GST-registered or not.</p>
+        <p>Built by Asynarch. Contact: contact@asynarch.com</p>
         <a href="https://asynarch.com/about">Read full About Asynarch page</a>
       </section>
     </footer>

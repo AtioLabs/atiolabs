@@ -23,20 +23,20 @@ Instead of forcing founders and teams to manually categorize bank statements, na
 
 ## About Asynarch
 
-Asynarch started in Madurai, in June 2026.
+I have spent a lot of time watching how businesses actually run.
 
-The idea didn't start with accounting. It started with a simpler thought: make people's lives easier. So I built things. Then I used them, and hated using them too. Easier still meant work.
+The work itself is rarely the problem. A service gets delivered, a customer pays, money moves. Then another job begins: someone records what happened, remembers who owes what, chases the payment, matches it against the invoice, works out the tax. Next month, all of it again. The business ran once in the real world. Now a person runs it again inside software.
 
-I stopped building and started watching. What people were doing with their time, everywhere, in businesses with nothing in common. One thought stuck: software should do the job itself. Not wait for someone to run it.
+That repetition is drudgery. Memory, arithmetic, follow-up. Skilled people do it, but it is not skilled work. Software was supposed to remove it. Instead, software became one more thing that needs a human sitting in front of it, translating reality into forms. Making the forms easier only made the translation faster.
 
-For accounting, that's the whole idea: you say what happened, it takes care of the rest. For service businesses in India, GST-registered or not.
+Asynarch exists to create the alternative: machines that take a job off a person entirely. We are building systems that understand what happened, work out what follows, and finish it — asking a human only when a real decision is involved. A few years ago this could not be done. Now it can, and we are the ones doing it.
 
-We're a three-person team: Naveen (CTO), Nantha (CFO), and Asrul (CEO).
+River is the first of these systems, for accounting. You say what happened, and the invoice is raised, the payment recorded, the amount owed tracked, the GST and TDS worked out. The books are current because nothing waits until the end of the month to be reconstructed.
 
-We called it River. Accounting shouldn't be something you sit down and do. It should just move, the way a river does, without you standing over it.
- 
-The human mind wasn't built to spend thirty years operating tools. Let people do the work that creates impact, and let the machine handle the rest. Accounting was just the first place to fix it.
- 
+Accounting is where we begin. Every other function of a business has the same pattern — a person in the middle, doing work that no longer needs a person. Some of it is on screens. Much of it is in the physical world. We will build for those too, as we reach them.
+
+We are three people: Naveen, Nantha, and me. We are optimistic for a plain reason. The waste is visible everywhere, the means to remove it are in our hands, and people given their time back will use it for better things.
+
 — Asrul
 
 ## Writing
@@ -57,8 +57,8 @@ River is operated by Asynarch Autonomiccomputing Private Limited ("Asynarch"). W
 - Company: Asynarch
 - Legal Name: Asynarch Autonomiccomputing Private Limited
 - Product: River
-- Team: Naveen (CTO), Nantha (CFO), Asrul (CEO)
-- Location: Madurai
+- Audience: Service businesses in India, GST-registered or not
+- Team: Naveen, Nantha, Asrul
 - Website: https://asynarch.com
 - Email: contact@asynarch.com
 - Twitter: https://x.com/asynarch
