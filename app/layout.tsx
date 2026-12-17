@@ -68,6 +68,12 @@ export const metadata: Metadata = {
     description: "Tell River what happened. It does the rest.",
     images: ["/og.png"],
   },
+  verification: {
+    other: {
+      "business-profile-verification":
+        "3e2Xy-3STFWLDIMvJRbM3WzebGc_SNI9Vv6zn3eLn2w",
+    },
+  },
   other: {
     brand: "Asynarch",
     product: "River",
