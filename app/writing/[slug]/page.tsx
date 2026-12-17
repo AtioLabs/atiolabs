@@ -136,10 +136,6 @@ export default async function EssayPage({
         </article>
 
         <section className="closing">
-          <div>
-            <div className="meta">Writing by</div>
-            <h3>Asrul Ishath</h3>
-          </div>
           <Link className="back" href="/writing">
             All writing ↗
           </Link>

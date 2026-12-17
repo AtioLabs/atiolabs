@@ -92,16 +92,8 @@
   padding: 42px 0 64px;
   border-top: 1px solid #dcd9d1;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: end;
-  gap: 30px;
-}
-.wr .closing h3 {
-  font-family: var(--font-display), Georgia, serif;
-  font-weight: 400;
-  font-size: 30px;
-  letter-spacing: -0.03em;
-  margin: 8px 0 0;
 }
 .wr .back { font-size: 12px; }
 
@@ -155,9 +147,8 @@
   .wr .essay p { margin-bottom: 25px; }
   .wr .essay h2 { font-size: 29px; margin: 47px 0 22px; }
   .wr .notes { margin-top: 44px; }
-  .wr .closing { margin: 0 24px; padding: 30px 0 44px; display: block; }
-  .wr .closing h3 { font-size: 27px; }
-  .wr .back { display: inline-block; margin-top: 24px; }
+  .wr .closing { margin: 0 24px; padding: 30px 0 44px; display: block; text-align: right; }
+  .wr .back { display: inline-block; }
   .wr .wr-footer { margin: 0 24px; line-height: 1.6; gap: 18px; font-size: 9px; }
   .wr .index-head { margin: 57px 24px 40px; }
   .wr .index-head h1 { font-size: 56px; margin: 18px 0; }
