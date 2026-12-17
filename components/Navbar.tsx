@@ -115,13 +115,13 @@ export default function Navbar() {
         <div className="pointer-events-auto flex md:hidden items-center gap-1.5">
           <Link
             href="/writing"
-            className="px-2.5 py-1.5 rounded-full bg-[#FBFAF6]/90 backdrop-blur-md border border-[#141413]/10 text-xs font-mono text-[#57534E] hover:text-[#141413] shadow-xs transition-colors"
+            className="hidden min-[480px]:block px-2.5 py-1.5 rounded-full bg-[#FBFAF6]/90 backdrop-blur-md border border-[#141413]/10 text-xs font-mono text-[#57534E] hover:text-[#141413] shadow-xs transition-colors"
           >
             Writing
           </Link>
           <Link
             href="/about"
-            className="px-2.5 py-1.5 rounded-full bg-[#FBFAF6]/90 backdrop-blur-md border border-[#141413]/10 text-xs font-mono text-[#57534E] hover:text-[#141413] shadow-xs transition-colors"
+            className="hidden min-[380px]:block px-2.5 py-1.5 rounded-full bg-[#FBFAF6]/90 backdrop-blur-md border border-[#141413]/10 text-xs font-mono text-[#57534E] hover:text-[#141413] shadow-xs transition-colors"
           >
             About
           </Link>
@@ -129,9 +129,17 @@ export default function Navbar() {
             href="https://calendly.com/asynarch-team/30min"
             target="_blank"
             rel="noopener noreferrer"
+            className="px-2.5 py-1.5 rounded-full bg-[#FBFAF6]/90 backdrop-blur-md border border-[#141413]/10 text-xs font-mono text-[#57534E] hover:text-[#141413] shadow-xs transition-colors whitespace-nowrap"
+          >
+            Book a call
+          </a>
+          <a
+            href="https://river.asynarch.com"
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn-indigo px-3 py-2 text-xs font-sans font-medium rounded-full cursor-pointer shadow-sm whitespace-nowrap"
           >
-            Book a demo
+            Open River ↗
           </a>
         </div>
 
@@ -187,7 +195,7 @@ export default function Navbar() {
           <div className="hidden lg:block w-[1px] h-3.5 bg-[#141413]/10"></div>
 
           {/* BESPOKE RIVER SYSTEM STATUS TRAY */}
-          <div className="flex items-center gap-2.5 lg:gap-3 font-mono text-[11px] text-[#57534E] select-none">
+          <div className="hidden xl:flex items-center gap-2.5 lg:gap-3 font-mono text-[11px] text-[#57534E] select-none">
             {/* Live Micro-Soundwave Audio Ready */}
             <span className="sound-bars !gap-0.5 !h-3">
               <i className="!w-0.5 !bg-[#172554]"></i>
@@ -216,9 +224,17 @@ export default function Navbar() {
             href="https://calendly.com/asynarch-team/30min"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-indigo px-4 py-1.5 text-xs font-sans font-medium cursor-pointer shadow-sm hover:scale-105 transition-transform"
+            className="text-xs font-sans text-[#57534E] hover:text-[#141413] transition-colors whitespace-nowrap"
           >
-            Book a demo
+            Book a call
+          </a>
+          <a
+            href="https://river.asynarch.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-indigo px-4 py-1.5 text-xs font-sans font-medium cursor-pointer shadow-sm hover:scale-105 transition-transform whitespace-nowrap"
+          >
+            Open River ↗
           </a>
         </div>
 

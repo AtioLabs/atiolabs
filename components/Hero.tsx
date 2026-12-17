@@ -286,13 +286,21 @@ export default function Hero() {
           {/* Action CTAs */}
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <a
+              href="https://river.asynarch.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-indigo border border-transparent px-6 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-sans font-medium cursor-pointer shadow-lg hover:scale-105 transition-transform inline-flex items-center gap-2"
+            >
+              <span>Open River</span>
+              <span className="opacity-70">➔</span>
+            </a>
+            <a
               href="https://calendly.com/asynarch-team/30min"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-indigo px-6 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-sans font-medium cursor-pointer shadow-lg hover:scale-105 transition-transform inline-flex items-center gap-2"
+              className="px-5 sm:px-7 py-3.5 sm:py-4 rounded-full bg-white/90 backdrop-blur-md hover:bg-white text-[#141413] border border-[#141413]/10 text-sm sm:text-base font-sans font-medium transition-all shadow-sm cursor-pointer hover:scale-105 inline-flex items-center"
             >
-              <span>Book a 30-min demo</span>
-              <span className="opacity-70">➔</span>
+              Book a call for full bookkeeping
             </a>
             <button
               onClick={() => scrollToSection("how-it-works")}

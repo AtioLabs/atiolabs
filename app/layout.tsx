@@ -144,10 +144,10 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          name: "What happens after I join early access?",
+          name: "How do I start using River?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "We’ll contact you when River is ready to understand your business and bring in your existing accounting data.",
+            text: "River is open now at river.asynarch.com. For full bookkeeping handled by our team, book a call.",
           },
         },
       ],

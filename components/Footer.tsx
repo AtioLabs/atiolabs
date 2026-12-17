@@ -284,7 +284,7 @@ export default function Footer() {
                     River is operated by Asynarch Autonomiccomputing Private Limited (&ldquo;Asynarch&rdquo;).
                   </p>
                   <p>
-                    We only collect the details you share when you book a demo, and use them solely to arrange and follow up on that demo.
+                    We only collect the details you share when you book a call, and use them solely to arrange and follow up on that call.
                   </p>
                   <p>
                     We do not sell, share, or use your information for third-party marketing, tracking, or telemetry.
@@ -299,10 +299,10 @@ export default function Footer() {
                     River is a software platform operated by Asynarch Autonomiccomputing Private Limited (&ldquo;Asynarch&rdquo;).
                   </p>
                   <p>
-                    River by Asynarch is currently in pre-launch early access. Early access features are subject to continuous refinement.
+                    River is open for service businesses in India. Full bookkeeping service is available by call.
                   </p>
                   <p>
-                    By submitting your details or scheduling a demo, you agree to receive product updates and onboarding communications regarding River.
+                    By submitting your details or scheduling a call, you agree to receive product updates and onboarding communications regarding River.
                   </p>
                   <p className="pt-2 font-mono text-xs text-[#141413]">
                     Contact: <a href="mailto:contact@asynarch.com" className="text-[#172554] underline">contact@asynarch.com</a>
