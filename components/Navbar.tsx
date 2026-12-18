@@ -134,7 +134,7 @@ export default function Navbar() {
             Book a call
           </a>
           <a
-            href="https://river.asynarch.com"
+            href="https://river.asynarch.com/register"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-indigo px-3 py-2 text-xs font-sans font-medium rounded-full cursor-pointer shadow-sm whitespace-nowrap"
@@ -229,7 +229,7 @@ export default function Navbar() {
             Book a call
           </a>
           <a
-            href="https://river.asynarch.com"
+            href="https://river.asynarch.com/register"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-indigo px-4 py-1.5 text-xs font-sans font-medium cursor-pointer shadow-sm hover:scale-105 transition-transform whitespace-nowrap"

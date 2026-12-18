@@ -286,7 +286,7 @@ export default function Hero() {
           {/* Action CTAs */}
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <a
-              href="https://river.asynarch.com"
+              href="https://river.asynarch.com/register"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-indigo border border-transparent px-6 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-sans font-medium cursor-pointer shadow-lg hover:scale-105 transition-transform inline-flex items-center gap-2"

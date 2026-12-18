@@ -27,7 +27,7 @@ export default function CTA() {
         </p>
         <div className="mt-8 flex w-full shrink-0 flex-col gap-3 sm:mt-0 sm:w-[360px]">
           <a
-            href="https://river.asynarch.com"
+            href="https://river.asynarch.com/register"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-between gap-6 rounded-[2px] bg-[#172554] px-[26px] py-5 text-[13px] leading-none text-[#FBFAF6] transition-all hover:-translate-y-[3px] hover:bg-[#24396e]"
